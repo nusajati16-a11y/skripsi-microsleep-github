@@ -1,0 +1,7 @@
+Kode,Kategori_Penyebab_Kesalahan,Gagal_Akibat_CLAHE_Broken,Gagal_Kedua_Model_BothWrong,Total_Gagal_CLAHE,Persen_Dari_Gagal_CLAHE,Diperbaiki_CLAHE_Fixed,Total_Semua_Kasus_E3,Persen_Dari_Semua_E3,GT_Normal,GT_Mengantuk,GT_Microsleep
+K1,Bayangan ekstrem pada area soket mata,2,0,2,2.3,2,4,3.7,0,1,1
+K2,Penguatan derau (noise amplification) akibat CLAHE,7,0,7,8.05,0,7,6.48,0,6,1
+K3,Kemiripan ekspresi transisi (Mengantuk <-> Microsleep / Normal),8,25,33,37.93,9,42,38.89,6,26,1
+K4,Posisi kepala miring atau menunduk ekstrem,0,0,0,0.0,0,0,0.0,0,0,0
+K5,"Oklusi area mata (kacamata, refleksi lensa, atau objek)",2,2,4,4.6,2,6,5.56,0,4,0
+K0,Lainnya / anomali anotasi dataset,30,11,41,47.13,8,49,45.37,16,12,13

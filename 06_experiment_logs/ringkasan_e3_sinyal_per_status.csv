@@ -1,0 +1,4 @@
+status_perbandingan,Jumlah_Kasus,Lum_Global_Base_Mean,Lum_Global_CLAHE_Mean,Lum_Mata_Base_Mean,Lum_Mata_CLAHE_Mean,Noise_BG_Base_Mean,Noise_BG_CLAHE_Mean,Rasio_Noise_BG_Mean
+Both_Wrong,38,85.841,100.543,112.025,124.553,2784.667,3513.796,1.754
+Broken_by_CLAHE,49,76.423,92.681,96.398,111.532,4053.27,5088.464,2.416
+Fixed_by_CLAHE,21,85.141,101.925,86.076,109.65,2306.908,3284.121,1.792

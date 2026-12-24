@@ -1,0 +1,7 @@
+Skenario,Kelas_ID,Kelas,Precision,Recall,F1_Score,mAP50,mAP50_95
+Tanpa CLAHE (Baseline),0,Normal,0.7956,0.8553,0.8244,0.823,0.6171
+Tanpa CLAHE (Baseline),1,Mengantuk,0.8292,0.8305,0.8299,0.8282,0.6234
+Tanpa CLAHE (Baseline),2,Microsleep,0.9544,0.99,0.9719,0.9743,0.647
+Dengan CLAHE (Usulan),0,Normal,0.7738,0.799,0.7862,0.7486,0.5489
+Dengan CLAHE (Usulan),1,Mengantuk,0.8102,0.738,0.7724,0.7351,0.5242
+Dengan CLAHE (Usulan),2,Microsleep,0.9449,0.9376,0.9412,0.9444,0.4997

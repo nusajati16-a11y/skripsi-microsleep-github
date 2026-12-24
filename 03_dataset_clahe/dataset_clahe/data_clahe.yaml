@@ -1,0 +1,9 @@
+path: /content/datasets/dataset_clahe
+train: train/images
+val: val/images
+test: test/images
+nc: 3
+names:
+  0: Normal
+  1: Mengantuk
+  2: Microsleep

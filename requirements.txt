@@ -1,0 +1,9 @@
+ultralytics
+opencv-python
+numpy
+pandas
+scipy
+matplotlib
+Pillow
+imagehash
+PyYAML

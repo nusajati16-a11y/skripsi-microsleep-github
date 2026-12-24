@@ -1,0 +1,18 @@
+Model,Ground_Truth,Prediksi_Salah,Jumlah_Kasus
+Dengan CLAHE (Usulan),Mengantuk,Normal,42
+Dengan CLAHE (Usulan),Microsleep,Mengantuk,14
+Dengan CLAHE (Usulan),Normal,Mengantuk,10
+Dengan CLAHE (Usulan),Normal,Normal,9
+Dengan CLAHE (Usulan),Mengantuk,Microsleep,4
+Dengan CLAHE (Usulan),Normal,Microsleep,3
+Dengan CLAHE (Usulan),Mengantuk,Mengantuk,2
+Dengan CLAHE (Usulan),Microsleep,Normal,2
+Dengan CLAHE (Usulan),Mengantuk,TidakTerdeteksi,1
+Tanpa CLAHE (Baseline),Mengantuk,Normal,21
+Tanpa CLAHE (Baseline),Normal,Mengantuk,17
+Tanpa CLAHE (Baseline),Mengantuk,Microsleep,8
+Tanpa CLAHE (Baseline),Normal,Microsleep,6
+Tanpa CLAHE (Baseline),Normal,Normal,4
+Tanpa CLAHE (Baseline),Mengantuk,Mengantuk,1
+Tanpa CLAHE (Baseline),Microsleep,Mengantuk,1
+Tanpa CLAHE (Baseline),Microsleep,Microsleep,1

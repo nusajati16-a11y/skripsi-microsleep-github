@@ -1,0 +1,2 @@
+Skenario,Model_Weights,Total_Frame,Steady_Frame,Luminance_L_Mean,Prep_ms_Mean,Prep_ms_SD,Inf_ms_Mean,Inf_ms_SD,Total_ms_Mean,Total_ms_SD,FPS_Mean,FPS_SD,FPS_Median,FPS_CI95_Low,FPS_CI95_High,Target_Realtime_25FPS_Met,Max_Closed_Duration_s,Alert_Events_Count
+tanpa_clahe,best_baseline.pt,107,102,146.42,1.677,0.144,99.376,15.583,101.303,15.687,10.08,1.38,10.64,9.81,10.35,False,6.225,2

@@ -1,0 +1,9 @@
+path: C:/Users/jatgu/Documents/Skripsi_Nusa_Microsleep/03_dataset_clahe/dataset_baseline
+train: train/images
+val: val/images
+test: test/images
+nc: 3
+names:
+  0: Normal
+  1: Mengantuk
+  2: Microsleep
