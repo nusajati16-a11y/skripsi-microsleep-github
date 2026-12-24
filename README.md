@@ -21,5 +21,5 @@ Repositori kode sumber, bobot model final, dan log hasil evaluasi untuk peneliti
    ```
 2. Jalankan prototipe deteksi microsleep dari folder utama:
    ```bash
-   python 05_prototype_code/prototype_microsleep_realtime.py
+   python 05_prototype_code/deteksi_microsleep.py
    ```
